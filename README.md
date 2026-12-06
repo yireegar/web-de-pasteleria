@@ -2,27 +2,22 @@
 
 Prototipo web navegable y responsivo de **La Pastelería**, proveedor de pasteles por mayoreo para cafeterías, bodas y eventos. Es un prototipo **sin backend**: la sesión, los datos y los pedidos se simulan en el navegador.
 
-**Materia:** Aplicaciones Web · Universidad Tecnológica de León · ITIID
+**Materia:** Aplicaciones Web · Universidad Tecnológica de León 
 
 ## Integrantes y roles
 
 | Integrante | Rol |
 | --- | --- |
-| _(nombre)_ | 1. Coordinador y gestor del repositorio |
-| _(nombre)_ | 2. Diseñador UX/UI |
-| _(nombre)_ | 3. Desarrollador Front-End 1 (acceso) |
-| _(nombre)_ | 4. Desarrollador Front-End 2 (módulos) |
-| _(nombre)_ | 5. QA responsivo y documentación |
+| _Nadia_ | 1. Coordinador y gestor del repositorio |
+| _Jessica_ | 2. Diseñador UX/UI |
+| _Yiree_ | 3. Desarrollador Front-End 1 (acceso) |
+| _Yiree/Jessica_ | 4. Desarrollador Front-End 2 (módulos) |
+| _Nadia_ | 5. QA responsivo y documentación |
 
 ## Tecnologías
 
 HTML5 · CSS3 · JavaScript (ES6) · Bootstrap 5.3 (CDN) · Font Awesome 6 · Google Fonts (Playfair Display y Poppins) · Git/GitHub
 
-## Cómo ejecutarlo
-
-1. Descarga o clona el repositorio.
-2. Abre `index.html` en el navegador (doble clic). No requiere instalar nada, pero sí conexión a internet para cargar Bootstrap, los iconos y las fuentes desde su CDN.
-3. Alternativa: publícalo con GitHub Pages (Settings → Pages → rama `main`, carpeta raíz).
 
 ### Roles y credenciales de demostración
 
@@ -35,7 +30,7 @@ El sistema maneja cuatro roles. En `login.html` hay un botón por rol que llena 
 | Empleado de cocina (`cocina`) | `cocina@pasteleria.com` | `Cocina2026` | Ve los pedidos por preparar (Pendiente → Listo para entrega) y cambia su estado de producción. No captura pedidos. |
 | Empleado repartidor (`repartidor`) | `reparto@pasteleria.com` | `Reparto2026` | Ve los pedidos «Listo para entrega», «En ruta» y «Entregado» y actualiza su estado de entrega. No captura pedidos. |
 
-Las credenciales están definidas en `js/datos.js`; no son contraseñas reales. Las cuentas nuevas creadas en `registro.html` siempre tienen el rol `usuario`; solo el administrador puede asignar los roles de empleado o administrador. La sesión se guarda en `sessionStorage` y los datos (usuarios, productos y pedidos) en `localStorage`. Para restablecer los datos de demostración, borra el almacenamiento local del sitio desde las herramientas de desarrollo.
+Las credenciales están definidas en `js/datos.js`; no son contraseñas reales. Las cuentas nuevas creadas en `registro.html` siempre tienen el rol `usuario`; solo el administrador puede asignar los roles de empleado o administrador. La sesión se guarda en `sessionStorage` y los datos (usuarios, productos y pedidos) en `localStorage`. 
 
 ## Estructura de carpetas
 
@@ -70,7 +65,6 @@ Flujo completo: **Inicio → Login/Registro → Dashboard → Catálogo / Nuevo 
 
 ## Matriz de trazabilidad
 
-> Ajusta los RF y RNF para que coincidan con los del documento de la Actividad 3.
 
 | Requerimiento | Vista (archivo) | Componentes Bootstrap / JavaScript | Evidencia de verificación |
 | --- | --- | --- | --- |
@@ -87,8 +81,6 @@ Flujo completo: **Inicio → Login/Registro → Dashboard → Catálogo / Nuevo 
 
 ## Pruebas de responsividad (bitácora)
 
-Guarda las capturas en `docs/evidencias-responsive/` y completa la tabla.
-
 | Dispositivo | Tamaño (px) | Vistas probadas | Resultado | Observaciones |
 | --- | --- | --- | --- | --- |
 | Móvil compacto (Android) | 360 × 640 | | | |
@@ -98,11 +90,6 @@ Guarda las capturas en `docs/evidencias-responsive/` y completa la tabla.
 | Laptop / escritorio | 1366 × 768 y 1920 × 1080 | | | |
 | Dispositivo móvil real | _(modelo)_ | | | |
 
-## Declaración de uso de IA
-
-Se utilizó un asistente de IA (Claude, de Anthropic) como apoyo para estructurar el prototipo, generar código base y revisar la accesibilidad. El equipo revisó el código y puede explicar su funcionamiento.
-
-_(Edita o elimina este apartado según lo que haya hecho realmente tu equipo.)_
 
 ## Limitaciones conocidas
 
